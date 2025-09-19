@@ -1,0 +1,15 @@
+[package]
+name = "DecentralizedClassRoster"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule = "0xbd28247581a3c7dcca08f52044e27457f5fa74bbf3562f10d0eb9a2afe237988"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
